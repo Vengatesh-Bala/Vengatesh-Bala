@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0b1626"/><stop offset="0.55" stop-color="#123b6d"/><stop offset="1" stop-color="#1f6feb"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="1200" height="250"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <path d="M0 212 Q75.0 230 150.0 212 Q225.0 194 300.0 212 Q375.0 230 450.0 212 Q525.0 194 600.0 212 Q675.0 230 750.0 212 Q825.0 194 900.0 212 Q975.0 230 1050.0 212 Q1125.0 194 1200.0 212 Q1275.0 230 1350.0 212 Q1425.0 194 1500.0 212 Q1575.0 230 1650.0 212 Q1725.0 194 1800.0 212 Q1875.0 230 1950.0 212 Q2025.0 194 2100.0 212 Q2175.0 230 2250.0 212 Q2325.0 194 2400.0 212 V0 H0 Z" fill="#1f6feb" opacity="0.35">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="7s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 200 Q75.0 222 150.0 200 Q225.0 178 300.0 200 Q375.0 222 450.0 200 Q525.0 178 600.0 200 Q675.0 222 750.0 200 Q825.0 178 900.0 200 Q975.0 222 1050.0 200 Q1125.0 178 1200.0 200 Q1275.0 222 1350.0 200 Q1425.0 178 1500.0 200 Q1575.0 222 1650.0 200 Q1725.0 178 1800.0 200 Q1875.0 222 1950.0 200 Q2025.0 178 2100.0 200 Q2175.0 222 2250.0 200 Q2325.0 178 2400.0 200 V0 H0 Z" fill="url(#g)">
+      <animateTransform attributeName="transform" type="translate" from="-600 0" to="0 0" dur="10s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <text x="600" y="95" text-anchor="middle" font-size="46" font-weight="700" fill="#ffffff">Vengatesh Balasubramanian
+    <animate attributeName="opacity" values="0;1" dur="1.2s"/>
+  </text>
+  <text x="600" y="142" text-anchor="middle" font-size="22" font-weight="600" fill="#cfe3ff">Cloud &amp; DevOps Engineer  |  AWS · Azure · GCP
+    <animate attributeName="opacity" values="0;0;1" dur="1.8s"/>
+  </text>
+</svg>
